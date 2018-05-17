@@ -12,9 +12,9 @@ On the other side, many people would like to rent their house in order to make s
 
 1. The primary target audience would be students planning to come to the US for further studies, but this application is not limited to students but also to any tenant who is looking for accommodation on a temporary basis.
 
-2. Second type of audience would be lessors who are willing to rent their apartments/properties.
+2. The second type of audience would be lessors who are willing to rent their apartments/properties.
 
-3. Third type of audience would be the real estate agents/brokers who form a link between the lessee and the lessor as we discussed that the landlord might not be able to look for tenants on his own.
+3. The third type of audience would be the real estate agents/brokers who form a link between the lessee and the lessor as we discussed that the landlord might not be able to look for tenants on his own.
 
 ### Solution Proposal:
 
@@ -79,15 +79,13 @@ There are very fewer websites which provide a variety of facilities to the users
 
 We all are aware of huge fan bases of every actor all around the world. But, there is no centralized place where a fan can not only view an actor’s past and upcoming movies but also get information directly from actors like most recent pictures, announcements, etc.
 
-Also there are very few places for actors, crew members, producers, directors to showcase their talent or get themselves connected to their fans.
+Also, there are very few places for actors, crew members, producers, directors to showcase their talent or get themselves connected to their fans.
 
 ### Target Audience:
 
 1. This website would be highly beneficial to huge fan bases who like to get updated information of their actors and the movie industry from trustworthy sources.
- 
-2. Also, the actors or other celebrities who wish to have their fans regularly acquainted about them and their upcoming movies, put their resume on display and also add personal information about them would love this website.
 
-3. Another type of target audience would be crew members, producers, directors etc who could sign in to create their own page and edit it.
+2. Another type of target audience would be actors, crew, members, producers, directors etc who could sign in to create their own page and edit it. Also, the actors or other celebrities who wish to have their fans regularly acquainted about them and their upcoming movies, put their resume on display and also add personal information about them would love this website.
 
 ### Solution proposal:
 
