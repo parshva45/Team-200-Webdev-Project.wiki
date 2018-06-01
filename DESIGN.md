@@ -38,6 +38,6 @@ The restaurant may not be open 24/7, but deciding on the delivery hours can acqu
 
 ### UML Diagrams:
 
-Class Diagram - https://github.com/parshva45/Team-200-Webdev-Project/blob/master/Design/Online%20Restaurant%20Sequence%20Diagram.pdf
+Class Diagram - https://github.com/parshva45/Team-200-Webdev-Project/blob/master/Design/Online%20Restaurant%20UML%20Class%20Diagram.pdf
 
-Sequence Diagram - https://github.com/parshva45/Team-200-Webdev-Project/blob/master/Design/Online%20Restaurant%20UML%20Class%20Diagram.pdf
+Sequence Diagram - https://github.com/parshva45/Team-200-Webdev-Project/blob/master/Design/Online%20Restaurant%20Sequence%20Diagram.pdf
