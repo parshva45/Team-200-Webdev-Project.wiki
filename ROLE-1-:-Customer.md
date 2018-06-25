@@ -90,7 +90,7 @@ Customer is on the [Profile](https://eze-cuisine-angular-client.herokuapp.com/pr
 2. Say "bob" follows you. Click on bob's list item to navigate to his [profile](https://eze-cuisine-angular-client.herokuapp.com/profile/bob) page. You'll be able to see a "Follow" button, recipes bob liked, rated, his followers and following.
 3. Click on the "Follow" button to follow bob.
 ### Result:
-You've now started following bob. The "Follow" button will change to "Unfollow" button which can be clicked to unfollow bob.
+You've now started following bob. The "Follow" button will change to "Unfollow" button which can be clicked to unfollow bob. You can see yourself on the list of followers of "bob" (in "bob"'s profile) and also see "bob" on the list of following users on your profile page.
 
 ## USE CASE 10: View Following and unfollow a user
 ### Prerequisite:
