@@ -3,6 +3,7 @@ A Customer can perform all the following use cases of an anonymous user:
 * Search for recipes
 * View recipe details such as its reviews and ratings from different customers/chefs/critics
 * View profile of other users including their liked recipes, rated recipes, followers and following.
+* If the other user is a chef, a list of recipes created by him can also be viewed.
 
 ## USE CASE 1: Register as a Customer
 ### Prerequisite:
@@ -36,7 +37,7 @@ User is on any page where there is a search bar in the top nav tab like [Home](h
 2. Click on search icon or press Enter key. You'll be directed to a [page](https://eze-cuisine-angular-client.herokuapp.com/search/pasta) with a list of recipes matching the keyword "pasta".
 3. Click on any recipe from the list. Say, you select "Salmon Pasta".
 ### Result:
-The Customer will be directed to Salmon Pasta's [recipe details](https://eze-cuisine-angular-client.herokuapp.com/search/pasta/Salmon-Pasta-1952225) page.
+The Customer will be directed to Salmon Pasta's [recipe details](https://eze-cuisine-angular-client.herokuapp.com/search/pasta/Salmon-Pasta-1952225) page where he can view it's ingredients, servings, time for preparation. Also, he can view a list of reviews from critics and a list of ratings from other users. They can also navigate to the profile of the corresponding user by clicking on their rating/review.
 
 ## USE CASE 4: Like/unlike a recipe
 ### Prerequisite:
@@ -44,7 +45,7 @@ User is on the [recipe details](https://eze-cuisine-angular-client.herokuapp.com
 ### Step to perform:
 Click on the circular heart button present on the bottom right corner of the recipe image to like/unlike the recipe 
 ### Result:
-The particular recipe will be liked/unliked by the Customer
+The particular recipe will be liked/unliked by the Customer which can also be viewed from his [Profile](https://eze-cuisine-angular-client.herokuapp.com/profile) page.
 
 ## USE CASE 5: Give rating for a recipe
 ### Prerequisite:
