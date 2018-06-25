@@ -78,6 +78,72 @@ A list of users that follow the logged in user will be displayed which on clicki
 ### Result:
 A list of users that the logged in user is following will be displayed with a button to Unfollow the user alongside each user. The user list item can be clicked to navigate to the profile of corresponding user.
 
+# USE CASE 6: User related to a recipe
+
+## USE CASE 6.1: User likes/unlikes a recipe
+Any logged in user (chef, critic or customer but not anonymous user or admin) can like/unlike a recipe
+### Prerequisite:
+User is on the [recipe details](https://eze-cuisine-angular-client.herokuapp.com/search/pasta/Salmon-Pasta-1952225) page of say "Salmon Pasta"
+### Step to perform:
+Click on the circular heart button present on the bottom right corner of the recipe image to like/unlike the recipe.
+### Result:
+The particular recipe will be liked/unliked by the user which can be noticed as number of likes would increase by one/decrease by one and can also be viewed under "Liked Recipes" tab from his [Profile](https://eze-cuisine-angular-client.herokuapp.com/profile) page.
+
+## USE CASE 6.2: User rates a recipe/updates the rating
+Any logged in user (chef, critic or customer but not anonymous user or admin) can rate a recipe.
+### Prerequisite:
+User is on the [recipe details](https://eze-cuisine-angular-client.herokuapp.com/search/pasta/Salmon-Pasta-1952225) page of say "Salmon Pasta"
+### Steps to perform:
+1. Below the list of ingredients, there are 5 stars present, Customer can select a rating/update the rating between 1-5 by accordingly clicking on star 1-5. Say you gave 4 stars.
+2. Click on the "Submit"/"Update" button to submit/update the rating.
+### Result:
+"Salmon Pasta" will be rated 4 by the user and a success message will be displayed saying "Rating submitted successfully". The same can also be viewed under "Rated Recipes" tab from his [Profile](https://eze-cuisine-angular-client.herokuapp.com/profile) page.
+
+## USE CASE 6.3: Critic reviews a recipe/updates the review
+Only a critic can review a recipe
+### Prerequisite:
+Critic is on the [recipe details](https://eze-cuisine-angular-client.herokuapp.com/search/pasta/Salmon-Pasta-1952225) page of say "Salmon Pasta"
+### Steps to perform:
+1. Below the list of ingredients, there are 5 stars present, Critic can select a rating between 1-5 by accordingly clicking on star 1-5. Say you gave 4 stars.
+2. Write some review in the text area below the star rating, say you entered "Very tasty!".
+3. Click on the "Submit" button to submit the rating.
+### Result:
+"Salmon Pasta" will be rated 4 and reviewed as "Very tasty!" by the Critic and a success message will be displayed saying "Rating submitted successfully".
+
+4. Now, below the list of ingredients, your 4-star rating and "Very Tasty!" review would already be present. Say you want to update it to 5-star rating and review as "Very very tasty!!!". Click on the 5th star accordingly and update the text in the text area to "Very very tasty!!!".
+5. Click on the "Update" button to submit the updated rating.
+### Result:
+"Salmon Pasta" will now be rated 5 and reviewed "Very very tasty!!!" by the Critic and a success message will be displayed saying "Rating submitted successfully". The same can also be viewed under "Rated Recipes" tab from his [Profile](https://eze-cuisine-angular-client.herokuapp.com/profile) page.
+
+## USE CASE 6.4: Chef creates/updates/deletes a recipe
+Only a chef can create/update/delete a recipe.
+### Prerequisite:
+Chef is on the [Profile](https://eze-cuisine-angular-client.herokuapp.com/profile) page
+### Steps to perform:
+1. Click on "Your Recipes" nav tab. A list of recipes created by the Chef will be displayed below an "Add a recipe" button.
+2. Click on "Add a recipe" button. A form will be displayed in a modal.
+3. Fill the fields in the form. For eg. enter recipe name as "Super tasty pasta", enter each ingredient in different line say:
+* 1pkt pasta
+* sauce of 4 tomatoes
+* chopped chillies
+* chilly flakes
+* oregano
+
+image URL as "https://creamcentre.com/files/6513/6057/3678/pasta_in_pasta.jpg", number of servings as 4 and total time required as "2 hr".
+
+4. Click "Add" button.
+### Result:
+Modal will get closed, recipe "Super tasty pasta" will be created which can be viewed in the list of recipes created by you in the "Your Recipes" nav tab.
+
+5. Click on the blue pencil button corresponding to "Super tasty pasta" recipe you just created. A form will be displayed in a modal with prefilled details of the "Super tasty pasta" recipe.
+6. Update the fields in the form you wish to update, say you wish to change the recipe name to "Tasty pasta" and number of servings to 2.
+7. Click "Update" button.
+### Result:
+Modal will get closed, "Tasty pasta" recipe will be set which can be viewed in the list of recipes created by you in the "Your Recipes" nav tab.
+
+8. Click on the red trash button corresponding to the "Tasty pasta" recipe.
+### Result:
+The recipe "Tasty pasta" will get deleted and will disappear from the list of recipes created by you in the "Your Recipes" nav tab.
 
 # USE CASE 8: Admin creates a user
 ### Prerequisite:
